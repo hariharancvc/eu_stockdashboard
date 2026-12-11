@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796860098,
+  "updatedAt": 1796955183,
   "source": "yahoo_finance",
   "settings": {
     "liquidityThreshold": 10000000,
@@ -7,83 +7,7 @@
     "breakoutPct": 0.02,
     "volumeSpikeMultiplier": 2.0
   },
-  "items": [
-    {
-      "company": "Rolls-Royce Holdings plc",
-      "ticker": "RR.L",
-      "symbol": "RR.L",
-      "column": "aerospace",
-      "currentPrice": 1415.0,
-      "change": 30.8,
-      "percentChange": 2.2251,
-      "high": 1427.5999755859375,
-      "low": 1385.9129638671875,
-      "open": 1393.0,
-      "prevClose": 1384.199951171875,
-      "volume": 20702406,
-      "avgVolume20": 17310603,
-      "avgDollarVolume20": 24494502962,
-      "liquid": true,
-      "catalyst": true,
-      "catalystHeadline": null,
-      "breakout": false,
-      "breakoutLevel": 1424.5999755859375,
-      "volumeSpike2x": false,
-      "quoteTimestamp": "2026-12-09 00:00:00+00:00",
-      "signal": "Hold",
-      "dataSource": "Yahoo Finance / yfinance"
-    },
-    {
-      "company": "BAE Systems plc",
-      "ticker": "BA.L",
-      "symbol": "BA.L",
-      "column": "defense",
-      "currentPrice": 2127.0,
-      "change": 24.0,
-      "percentChange": 1.1412,
-      "high": 2127.0,
-      "low": 2093.0,
-      "open": 2101.0,
-      "prevClose": 2103.0,
-      "volume": 4328399,
-      "avgVolume20": 4958410,
-      "avgDollarVolume20": 10546537432,
-      "liquid": true,
-      "catalyst": true,
-      "catalystHeadline": null,
-      "breakout": false,
-      "breakoutLevel": 2103.0,
-      "volumeSpike2x": false,
-      "quoteTimestamp": "2026-12-09 00:00:00+00:00",
-      "signal": "Hold",
-      "dataSource": "Yahoo Finance / yfinance"
-    },
-    {
-      "company": "RELX PLC",
-      "ticker": "REL.L",
-      "symbol": "REL.L",
-      "column": "information",
-      "currentPrice": 3332.0,
-      "change": 32.0,
-      "percentChange": 0.9697,
-      "high": 3352.0,
-      "low": 3309.0,
-      "open": 3322.0,
-      "prevClose": 3300.0,
-      "volume": 2870062,
-      "avgVolume20": 3475580,
-      "avgDollarVolume20": 11580633060,
-      "liquid": true,
-      "catalyst": true,
-      "catalystHeadline": null,
-      "breakout": false,
-      "breakoutLevel": 3300.0,
-      "volumeSpike2x": false,
-      "quoteTimestamp": "2026-12-09 00:00:00+00:00",
-      "signal": "Hold",
-      "dataSource": "Yahoo Finance / yfinance"
-    }
-  ],
+  "items": [],
   "errors": [
     {
       "symbol": "SAP.DE",
@@ -163,6 +87,18 @@
     },
     {
       "symbol": "ENX.PA",
+      "error": "cannot convert float NaN to integer"
+    },
+    {
+      "symbol": "RR.L",
+      "error": "cannot convert float NaN to integer"
+    },
+    {
+      "symbol": "BA.L",
+      "error": "cannot convert float NaN to integer"
+    },
+    {
+      "symbol": "REL.L",
       "error": "cannot convert float NaN to integer"
     },
     {
